@@ -1,0 +1,54 @@
+body {
+    background: #222;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logout-area {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logout button */
+#logoutBtn {
+    padding: 10px 20px;
+    background: #ff4545;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Gate */
+.gate {
+    width: 10px;
+    height: 60px;
+    background: #444;
+    border-radius: 3px;
+    transition: 0.4s ease;
+}
+
+/* Man */
+.man {
+    width: 70px;
+    position: absolute;
+    right: -80px;
+    top: -10px;
+    transition: 1s ease;
+}
+
+/* When falling */
+.fall {
+    transform: translateY(250px) rotate(90deg);
+    opacity: 0;
+}
+
+/* Gate opening */
+.open {
+    transform: rotateY(80deg);
+}
